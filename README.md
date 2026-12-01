@@ -149,5 +149,6 @@
 ## Database
 |  |
 | ------- |
+| [0196-delete-duplicate-emails](https://github.com/devbratkumar13/DSA/tree/master/0196-delete-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/devbratkumar13/DSA/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
