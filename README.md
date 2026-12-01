@@ -62,6 +62,7 @@
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/devbratkumar13/DSA/tree/master/0043-multiply-strings) |
 | [0371-sum-of-two-integers](https://github.com/devbratkumar13/DSA/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/devbratkumar13/DSA/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/devbratkumar13/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -102,6 +103,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/devbratkumar13/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/devbratkumar13/DSA/tree/master/0043-multiply-strings) |
 | [0409-longest-palindrome](https://github.com/devbratkumar13/DSA/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/devbratkumar13/DSA/tree/master/0415-add-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/devbratkumar13/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -134,6 +136,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/devbratkumar13/DSA/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/devbratkumar13/DSA/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/devbratkumar13/DSA/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devbratkumar13/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
